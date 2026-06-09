@@ -1,0 +1,49 @@
+{
+  "name": "git-gud-cli",
+  "version": "0.1.0",
+  "description": "AI code review for your git diff — flags issues and writes your commit message. Runs as `git gud`.",
+  "type": "module",
+  "bin": {
+    "git-gud": "dist/cli.js",
+    "gitgud": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "start": "node dist/cli.js",
+    "test": "tsx --test test/*.test.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "git",
+    "cli",
+    "ai",
+    "claude",
+    "anthropic",
+    "code-review",
+    "commit",
+    "commit-message",
+    "conventional-commits",
+    "llm"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.70.0",
+    "picocolors": "^1.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsup": "^8.3.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
